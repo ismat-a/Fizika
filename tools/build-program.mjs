@@ -1,0 +1,37 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import { STAGES } from '../assets/js/data.js';
+import { TOPICS } from '../assets/js/topics.js';
+
+const escape = value => String(value).replace(/[&<>"']/g, character => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+})[character]);
+const byId = new Map(TOPICS.map(topic => [topic.id, topic]));
+if (byId.size !== TOPICS.length) throw new Error('Duplicate topic ID');
+const seen = new Set();
+const sections = STAGES.map(stage => {
+  const items = stage.topics.map((id, index) => {
+    const topic = byId.get(id);
+    if (!topic || topic.stage !== stage.id || seen.has(id)) throw new Error(`Invalid topic reference: ${id}`);
+    seen.add(id);
+    const lesson = topic.lesson
+      ? `<p><a href="${escape(topic.lesson)}">Dərsi aç →</a></p>`
+      : '<p class="lesson-status">Proqram bəndi · ətraflı dərs əlavə edilməyib</p>';
+    return `<li class="card program-topic" id="${escape(id)}"><h3 class="card-title">${index + 1}. ${escape(topic.title)}</h3><p class="math-requirement"><strong>Lazım olan riyaziyyat dərsləri:</strong> ${escape(topic.math)}</p>${lesson}</li>`;
+  }).join('\n');
+  const notes = (stage.notes || []).map(note => `<p>${escape(note)}</p>`).join('');
+  return `<section class="section program-stage" id="${escape(stage.id)}"><h2 class="program-heading">${escape(stage.heading)}</h2><ol class="program-list">${items}</ol>${notes ? `<div class="card stage-notes">${notes}</div>` : ''}</section>`;
+}).join('\n');
+if (seen.size !== TOPICS.length) throw new Error('Topics missing from stages');
+const navigation = STAGES.map(stage => `<a href="#${escape(stage.id)}">${escape(stage.name)}</a>`).join('');
+const page = await readFile('branches.html', 'utf8');
+const start = page.indexOf('<nav class="stage-links"');
+const end = page.indexOf('</main>', start);
+if (start < 0 || end < 0) throw new Error('Program container missing');
+const generated = `<nav class="stage-links" aria-label="Mərhələlər">${navigation}</nav>${sections}`;
+const result = page.slice(0, start) + generated + page.slice(end);
+if (process.argv.includes('--check')) {
+  if (result !== page) throw new Error('Run node tools/build-program.mjs to refresh branches.html');
+} else {
+  await writeFile('branches.html', result);
+}
+console.log(`Program verified: ${STAGES.length} stages, ${seen.size} topics.`);
