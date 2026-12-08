@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eğik atış simulyasiyası — Fizika Yolu</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <main class="container simulation-page">
+    <a class="back-link" href="../../topic.html">← Dərsə qayıt</a>
+    <header class="hero">
+      <p class="card-meta">Təhlükəsiz kompüter modeli</p>
+      <h1>Eğik atış simulyasiyası</h1>
+      <p>Başlanğıc sürəti və bucağı dəyişdirərək cismin trayektoriyasını müşahidə edin.</p>
+    </header>
+    <section class="card simulation-panel">
+      <div class="simulation-controls">
+        <label for="speed">Başlanğıc sürəti <output id="speed-value">20</output> m/s</label>
+        <input id="speed" type="range" min="5" max="40" value="20">
+        <label for="angle">Atış bucağı <output id="angle-value">45</output>°</label>
+        <input id="angle" type="range" min="10" max="80" value="45">
+        <button id="reset" type="button">Başlanğıca qaytar</button>
+      </div>
+      <canvas id="projectile-canvas" width="720" height="380" aria-label="Eğik atış trayektoriyası"></canvas>
+      <p id="simulation-result" role="status"></p>
+    </section>
+  </main>
+  <script src="simulation.js"></script>
+</body>
+</html>

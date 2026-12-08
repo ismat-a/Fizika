@@ -1,0 +1,16 @@
+{
+  "id": "movzu-010",
+  "title": "Fizikada ölçmə və vahidlər",
+  "stage": "VII sinif",
+  "difficulty": 1,
+  "durationMinutes": 15,
+  "prerequisites": ["Onluq kəsrlər", "Ölçü vahidlərinin çevrilməsi"],
+  "objectives": [
+    "Ölçü vahidinin fiziki kəmiyyət üçün əhəmiyyətini izah etmək",
+    "Əsas SI vahidlərini tanımaq",
+    "Sadə vahid çevirmələrini yerinə yetirmək"
+  ],
+  "lessonPage": "../../topic.html",
+  "simulation": null,
+  "status": "published"
+}
