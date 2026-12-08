@@ -1,0 +1,32 @@
+{
+  "id": "movzu-012",
+  "title": "Kütlə, həcm və sıxlıq",
+  "stage": "merhele-02",
+  "difficulty": 1,
+  "durationMinutes": 30,
+  "prerequisites": [
+    "Həcm düsturları",
+    "bölmə",
+    "düz və tərs mütənasiblik"
+  ],
+  "objectives": [
+    "Kütlə, həcm və sıxlığı fərqləndirmək",
+    "Sıxlıq düsturunu və kub vahid çevirmələrini tətbiq etmək",
+    "Yerdəyişən maye ilə həcm ölçməsini izah etmək"
+  ],
+  "lessonPage": "topic.html?id=movzu-012",
+  "simulation": null,
+  "status": "published",
+  "content": "movzu-012.md",
+  "summary": "Maddələri kütlə–həcm nisbəti ilə müqayisə etmək və ölçmə nəticələrini şərh etmək.",
+  "quiz": {
+    "question": "Eynicinsli metal blok iki bərabər hissəyə bölünür. Hər hissənin sıxlığı necə dəyişir?",
+    "options": [
+      "Yarıya enir",
+      "Dəyişmir",
+      "İkiqat artır"
+    ],
+    "answer": 1,
+    "explanation": "Kütlə və həcm eyni nisbətdə azaldığı üçün ρ = m/V sabit qalır."
+  }
+}

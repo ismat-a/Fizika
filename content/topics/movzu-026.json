@@ -1,0 +1,32 @@
+{
+  "id": "movzu-026",
+  "title": "Mexaniki rəqslər, dalğalar, səs və rezonans",
+  "stage": "merhele-04",
+  "difficulty": 3,
+  "durationMinutes": 40,
+  "prerequisites": [
+    "Periodik funksiyalara giriş",
+    "tərs mütənasiblik",
+    "qrafiklər"
+  ],
+  "objectives": [
+    "Period, tezlik, amplitud və dalğa uzunluğunu ayırmaq",
+    "v = λf əlaqəsini və əks-səda hesabını tətbiq etmək",
+    "Rezonansın və sönmənin rolunu izah etmək"
+  ],
+  "lessonPage": "topic.html?id=movzu-026",
+  "simulation": null,
+  "status": "published",
+  "content": "movzu-026.md",
+  "summary": "Periodik hərəkəti, mühitdə dalğa yayılmasını və səs hadisələrini vahid anlayışlarla izah etmək.",
+  "quiz": {
+    "question": "Dalğanın tezliyi 4 Hz, yayılma sürəti 12 m/s-dir. Dalğa uzunluğu nədir?",
+    "options": [
+      "3 m",
+      "0,33 m",
+      "48 m"
+    ],
+    "answer": 0,
+    "explanation": "λ = v/f = 12/4 = 3 m. Tezliklə dalğa uzunluğu ayrı kəmiyyətlərdir."
+  }
+}

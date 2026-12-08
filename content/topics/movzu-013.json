@@ -1,0 +1,33 @@
+{
+  "id": "movzu-013",
+  "title": "Mexaniki hərəkət: yol, zaman və orta sürət",
+  "stage": "merhele-02",
+  "difficulty": 1,
+  "durationMinutes": 30,
+  "prerequisites": [
+    "Nisbət",
+    "vahid çevirmələri",
+    "koordinat sistemi",
+    "yol-zaman qrafiki"
+  ],
+  "objectives": [
+    "İstinad cisminin rolunu izah etmək",
+    "Yol ilə yerdəyişməni ayırmaq",
+    "Fasiləli hərəkətin orta sürətini hesablamaq"
+  ],
+  "lessonPage": "topic.html?id=movzu-013",
+  "simulation": null,
+  "status": "published",
+  "content": "movzu-013.md",
+  "summary": "İstinad sistemindən başlayaraq yolu, yerdəyişməni və səfərin orta sürətini hesablamaq.",
+  "quiz": {
+    "question": "Cisim 100 m irəli, 100 m geri yolu 50 s-də gedir. Orta yol sürəti nədir?",
+    "options": [
+      "0 m/s",
+      "2 m/s",
+      "4 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Ümumi yol 200 m-dir: 200/50 = 4 m/s. Sıfır olan yerdəyişmədir."
+  }
+}

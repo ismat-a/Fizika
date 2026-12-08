@@ -1,0 +1,32 @@
+{
+  "id": "movzu-015",
+  "title": "Təzyiq, Paskal prinsipi və Arximed qüvvəsi",
+  "stage": "merhele-02",
+  "difficulty": 2,
+  "durationMinutes": 40,
+  "prerequisites": [
+    "Sahə və həcm",
+    "kəsrlər",
+    "sadə xətti tənliklər"
+  ],
+  "objectives": [
+    "Təzyiq və qüvvəni fərqləndirmək",
+    "İzafi və mütləq maye təzyiqini hesablamaq",
+    "Batmış həcmdən Arximed qüvvəsini tapmaq"
+  ],
+  "lessonPage": "topic.html?id=movzu-015",
+  "simulation": null,
+  "status": "published",
+  "content": "movzu-015.md",
+  "summary": "Təzyiqin sahə və dərinliklə əlaqəsini, hidravlik qurğuları və üzməni izah etmək.",
+  "quiz": {
+    "question": "Suda tam batmış cismin həcmi 0,001 m³-dir. ρ = 1000 kg/m³, g = 10 m/s² üçün Arximed qüvvəsi nədir?",
+    "options": [
+      "1 N",
+      "10 N",
+      "100 N"
+    ],
+    "answer": 1,
+    "explanation": "Fₐ = ρgV = 1000 × 10 × 0,001 = 10 N."
+  }
+}

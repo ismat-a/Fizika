@@ -1,0 +1,32 @@
+{
+  "id": "movzu-016",
+  "title": "İş, güc və enerji",
+  "stage": "merhele-02",
+  "difficulty": 2,
+  "durationMinutes": 35,
+  "prerequisites": [
+    "Vurma və bölmə",
+    "düsturun çevrilməsi",
+    "vahid çevirmələri"
+  ],
+  "objectives": [
+    "İşin müsbət, mənfi və sıfır olduğu halları ayırmaq",
+    "Kinetik və potensial enerjini hesablamaq",
+    "Güc və enerjinin vahidlərini fərqləndirmək"
+  ],
+  "lessonPage": "topic.html?id=movzu-016",
+  "simulation": null,
+  "status": "published",
+  "content": "movzu-016.md",
+  "summary": "Qüvvənin işi ilə enerji dəyişməsini əlaqələndirmək, gücü və faydalı iş əmsalını hesablamaq.",
+  "quiz": {
+    "question": "Eyni kütləli cismin sürəti ikiqat artır. Kinetik enerji necə dəyişir?",
+    "options": [
+      "İkiqat artır",
+      "Dördqat artır",
+      "Dəyişmir"
+    ],
+    "answer": 1,
+    "explanation": "Eₖ = mv²/2 olduğuna görə sürətin ikiqat artması enerjini 2² = 4 dəfə artırır."
+  }
+}

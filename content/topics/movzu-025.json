@@ -1,0 +1,32 @@
+{
+  "id": "movzu-025",
+  "title": "İmpuls və mexaniki enerjinin saxlanması",
+  "stage": "merhele-04",
+  "difficulty": 3,
+  "durationMinutes": 40,
+  "prerequisites": [
+    "Kvadrat ifadələr",
+    "tənliklər sistemi",
+    "işarəli ədədlər"
+  ],
+  "objectives": [
+    "İmpuls və qüvvə impulsunu hesablamaq",
+    "Elastik və qeyri-elastik toqquşmaları ayırmaq",
+    "Qorunma qanunlarının şərtlərini müəyyən etmək"
+  ],
+  "lessonPage": "topic.html?id=movzu-025",
+  "simulation": null,
+  "status": "published",
+  "content": "movzu-025.md",
+  "summary": "Toqquşmaları və hərəkəti sistem seçimi, xarici impuls və enerji balansı ilə həll etmək.",
+  "quiz": {
+    "question": "Xarici impuls cüzi olan tam qeyri-elastik toqquşmada hansı fikir doğrudur?",
+    "options": [
+      "İmpuls və kinetik enerji mütləq qorunur",
+      "İmpuls qorunur, kinetik enerji azala bilər",
+      "İmpuls mütləq sıfır olur"
+    ],
+    "answer": 1,
+    "explanation": "Sistemin impulsu qorunur; kinetik enerjinin bir hissəsi daxili enerji və deformasiyaya çevrilir."
+  }
+}

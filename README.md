@@ -65,3 +65,9 @@ Simulyasiyadan uyğun `topic.html?id=<id>` dərsinə geri bağlantı verin.
 ## Kitabxanalar
 
 Markdown üçün Marked, təhlükəsiz HTML üçün DOMPurify lokal `assets/vendor/` fayllarından işləyir; CDN tələb olunmur. Versiyalar `package-lock.json` ilə sabitlənir, lisenziyalar vendor qovluğundadır. Asılılıqları yenilədikdə `node_modules/marked/lib/marked.esm.js` və `node_modules/dompurify/dist/purify.es.mjs` fayllarını müvafiq `marked.js` və `purify.js` adları ilə yenidən köçürün və testləri işlədin.
+
+## Mexanika — ilk 10 dərs
+
+`branches.html#mechanics` bölməsində VII–X sinif proqramından seçilən sıra verilir: sıxlıq (012), hərəkət (013), qüvvələr (014), təzyiq və üzmə (015), iş və enerji (016), kinematika qrafikləri (023), Nyuton qanunları (024), impuls və enerji qorunması (025), rəqs və dalğalar (026), maili atış (029). Hazırlıq mərhələsinin ümumi təbiət mövzuları bu onluğa daxil deyil. Ardıcıllıq `assets/js/mechanics.js` ilə idarə olunur; dərslərdə əvvəlki/növbəti keçidləri var.
+
+Hər dərsdə izahlar, düsturların tətbiq şərtləri, həll edilmiş nümunələr, açılan cavablarla üç müstəqil çalışma və interaktiv yoxlama sualı mövcuddur. Dörd orijinal SVG sxem `assets/images/mechanics/` altında saxlanılır: hərəkət qrafikləri, qüvvə diaqramı, dalğa və maili atış. Bunlar foto deyil, riyazi modellərdən hazırlanmış tədris illüstrasiyalarıdır; xarici şəkil və ya CDN tələb olunmur. Şəkillərin alternativ mətnləri dərslərin Markdown fayllarındadır.

@@ -177,3 +177,13 @@ tr:last-child td { border-bottom: 0; }
 .simulation-controls button { width: fit-content; padding: 8px 12px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); cursor: pointer; }
 #projectile-canvas { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-muted); }
 .simulation-result { margin-bottom: 0; }
+
+/* Lesson illustrations and the core mechanics reading sequence. */
+.topic-content img { display: block; max-width: 100%; height: auto; margin: 24px auto 8px; border-radius: 8px; background: white; }
+.topic-content { overflow-wrap: anywhere; }
+.topic-content table { display: block; max-width: 100%; overflow-x: auto; }
+.topic-content details { margin: 18px 0; padding: 16px; border: 1px solid var(--border); border-radius: 8px; }
+.topic-content summary { cursor: pointer; font-weight: 600; }
+.mechanics-index li { margin: 12px 0; }
+.mechanics-nav { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border); }
+.mechanics-nav p { flex-basis: 100%; margin: 0; }

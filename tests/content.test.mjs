@@ -5,7 +5,7 @@ import { validateIndex, validateTopic, safePath } from '../assets/js/content-sch
 import { loadCatalog } from '../tools/validate-content.mjs';
 const index=JSON.parse(await readFile('content/topics/index.json'));
 const topic=JSON.parse(await readFile('content/topics/movzu-010.json'));
-test('catalog and all references resolve', async()=>assert.equal((await loadCatalog()).size,2));
+test('catalog and all references resolve', async()=>assert.equal((await loadCatalog()).size,index.topics.length));
 test('invalid types, links, quiz and status fail validation',()=>{
   for(const patch of [{difficulty:'1'},{durationMinutes:0},{objectives:[]},{status:'draft'},{content:'../secret.md'},{lessonPage:'https://example.com'},{simulation:{path:'javascript:alert(1)',title:'bad'}},{quiz:{...topic.quiz,answer:8}}]) assert.throws(()=>validateTopic({...topic,...patch},index.topics[0]));
   assert.throws(()=>validateIndex({...index,topics:[index.topics[0],index.topics[0]]}));

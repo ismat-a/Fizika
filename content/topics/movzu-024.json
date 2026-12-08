@@ -1,0 +1,32 @@
+{
+  "id": "movzu-024",
+  "title": "Nyuton qanunları və qüvvələrin tarazlığı",
+  "stage": "merhele-04",
+  "difficulty": 3,
+  "durationMinutes": 40,
+  "prerequisites": [
+    "Vektorların toplanması",
+    "Pifaqor teoremi",
+    "xətti tənliklər"
+  ],
+  "objectives": [
+    "Nyutonun üç qanununun mənasını izah etmək",
+    "Sərbəst cisim diaqramı qurmaq",
+    "Əvəzləyici qüvvə və təcili hesablamaq"
+  ],
+  "lessonPage": "topic.html?id=movzu-024",
+  "simulation": null,
+  "status": "published",
+  "content": "movzu-024.md",
+  "summary": "Sərbəst cisim diaqramından başlayaraq qüvvələri oxlar üzrə toplamaq və hərəkəti hesablamaq.",
+  "quiz": {
+    "question": "Nyutonun üçüncü qanunundakı qüvvələr niyə bir cismin diaqramında bir-birini ləğv etmir?",
+    "options": [
+      "Qiymətləri fərqlidir",
+      "Müxtəlif cisimlərə təsir edirlər",
+      "Eyni istiqamətdədirlər"
+    ],
+    "answer": 1,
+    "explanation": "Qüvvələr qiymətcə bərabər və istiqamətcə əksdir, lakin hər biri qarşılıqlı təsirdəki ayrı cismə təsir edir."
+  }
+}

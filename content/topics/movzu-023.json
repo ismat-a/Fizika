@@ -1,0 +1,32 @@
+{
+  "id": "movzu-023",
+  "title": "Yerdəyişmə, sürət, təcil və hərəkət qrafikləri",
+  "stage": "merhele-04",
+  "difficulty": 3,
+  "durationMinutes": 40,
+  "prerequisites": [
+    "Koordinat sistemi",
+    "xətti və kvadrat funksiyalar",
+    "qrafik meyli və sahəsi"
+  ],
+  "objectives": [
+    "Sürət və təcilin işarələrini şərh etmək",
+    "Sabit təcilli hərəkət tənliklərini tətbiq etmək",
+    "v–t qrafikindən yol və yerdəyişməni tapmaq"
+  ],
+  "lessonPage": "topic.html?id=movzu-023",
+  "simulation": null,
+  "status": "published",
+  "content": "movzu-023.md",
+  "summary": "Sabit təcilli hərəkəti tənliklər və qrafiklərin meyli, sahəsi ilə təhlil etmək.",
+  "quiz": {
+    "question": "Sürət–zaman qrafiki ilə zaman oxu arasındakı işarəli sahə nəyi verir?",
+    "options": [
+      "Təcili",
+      "Yerdəyişməni",
+      "Qüvvəni"
+    ],
+    "answer": 1,
+    "explanation": "Sürət × zaman vahidi metrdir; işarəli sahə yerdəyişməni, sahələrin modullarının cəmi yolu verir."
+  }
+}

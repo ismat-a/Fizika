@@ -1,6 +1,7 @@
 import { marked } from '../vendor/marked.js';
 import DOMPurify from '../vendor/purify.js';
 import { validateIndex, validateTopic } from './content-schema.js';
+import { MECHANICS } from './mechanics.js';
 import { STAGES } from './data.js';
 const status = document.getElementById('lesson-status');
 const article = document.getElementById('lesson');
@@ -52,7 +53,19 @@ async function load() {
         feedback.textContent = correct ? `Doğru cavab! ${topic.quiz.explanation}` : 'Yanlış cavab. Yenidən cəhd edin.';
       }); quiz.append(button);
     });
-    quiz.append(feedback); article.append(quiz); article.hidden = false;
+    quiz.append(feedback); article.append(quiz);
+    const order = MECHANICS.indexOf(id);
+    if (order !== -1) {
+      const nav = element('nav', '', 'mechanics-nav');
+      nav.setAttribute('aria-label', 'Mexanika dərsləri');
+      nav.append(element('p', `Mexanika · ${order + 1} / ${MECHANICS.length}`));
+      for (const [target, label] of [[MECHANICS[order - 1], '← Əvvəlki dərs'], [null, 'Bütün mexanika dərsləri'], [MECHANICS[order + 1], 'Növbəti dərs →']]) {
+        if (target === undefined) continue;
+        const link = element('a', label); link.href = target ? `topic.html?id=${target}` : 'branches.html#mechanics'; nav.append(link);
+      }
+      article.append(nav);
+    }
+    article.hidden = false;
     status.textContent = entry.status === 'draft' ? 'Qaralama önizləməsi — yayımlanmayıb.' : '';
   } catch (error) {
     article.replaceChildren(); article.hidden = true;

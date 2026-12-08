@@ -3,14 +3,16 @@
   "title": "İkiölçülü hərəkət və maili atış",
   "stage": "merhele-05",
   "difficulty": 3,
-  "durationMinutes": 20,
+  "durationMinutes": 40,
   "prerequisites": [
     "Vektor proyeksiyaları",
-    "Sinus və kosinus"
+    "sinus və kosinus",
+    "kvadrat tənliklər"
   ],
   "objectives": [
     "Sürəti üfüqi və şaquli komponentlərə ayırmaq",
-    "Uçuş müddətini, hündürlüyü və məsafəni hesablamaq"
+    "Eyni və fərqli enmə hündürlüklərini fərqləndirmək",
+    "İdeal modeli simulyasiya nəticələri ilə yoxlamaq"
   ],
   "lessonPage": "topic.html?id=movzu-029",
   "simulation": {
@@ -19,15 +21,15 @@
   },
   "status": "published",
   "content": "movzu-029.md",
-  "summary": "Sabit ağırlıq təcili altında ikiölçülü hərəkətin modeli.",
+  "summary": "Hərəkəti komponentlərə ayıraraq trayektoriyanı, uçuş müddətini və məsafəni hesablamaq.",
   "quiz": {
-    "question": "Eyni başlanğıc və son hündürlükdə hansı bucaq maksimum məsafə verir?",
+    "question": "İdeal maili atışın zirvəsində hansı fikir doğrudur?",
     "options": [
-      "30°",
-      "45°",
-      "60°"
+      "Sürət və təcil sıfırdır",
+      "Şaquli sürət sıfır, təcil aşağıya g-dir",
+      "Üfüqi sürət sıfırdır"
     ],
     "answer": 1,
-    "explanation": "R = v₀² sin(2θ)/g; sin(90°) = 1 olduğuna görə θ = 45°."
+    "explanation": "Zirvədə vᵧ = 0, lakin cazibə təcili qalır. Üfüqi başlanğıc sürət varsa vₓ də qalır."
   }
 }
