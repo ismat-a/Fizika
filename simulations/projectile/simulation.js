@@ -1,3 +1,4 @@
+import { projectile } from './physics.js';
 const canvas = document.getElementById("projectile-canvas");
 const context = canvas.getContext("2d");
 const speedInput = document.getElementById("speed");
@@ -8,12 +9,9 @@ const result = document.getElementById("simulation-result");
 
 function drawSimulation() {
   const speed = Number(speedInput.value);
-  const angle = Number(angleInput.value) * Math.PI / 180;
-  const gravity = 9.81;
-  const flightTime = 2 * speed * Math.sin(angle) / gravity;
-  const range = speed * speed * Math.sin(2 * angle) / gravity;
-  const height = speed * speed * Math.sin(angle) ** 2 / (2 * gravity);
-  const scale = Math.min(620 / range, 250 / height);
+  const model = projectile(speed, Number(angleInput.value));
+  const { flightTime, range, height } = model;
+  const scale = Math.min(620 / Math.max(range, 1), 250 / Math.max(height, 1));
   const baseline = 320;
 
   speedValue.value = speed;
@@ -29,8 +27,7 @@ function drawSimulation() {
   context.beginPath();
   for (let step = 0; step <= 60; step += 1) {
     const time = flightTime * step / 60;
-    const x = speed * Math.cos(angle) * time;
-    const y = speed * Math.sin(angle) * time - gravity * time * time / 2;
+    const { x, y } = model.position(time);
     const screenX = 45 + x * scale;
     const screenY = baseline - y * scale;
     if (step === 0) context.moveTo(screenX, screenY);

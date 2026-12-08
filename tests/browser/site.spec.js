@@ -1,0 +1,47 @@
+import { test, expect } from '@playwright/test';
+import { readFile } from 'node:fs/promises';
+const metadata=JSON.parse(await readFile('content/topics/movzu-010.json','utf8'));
+test('program search, lesson, quiz, simulation and responsive layout',async({page})=>{
+  await page.goto('/branches.html');
+  await expect(page.locator('.program-topic')).toHaveCount(96);
+  await page.locator('#program-search').fill('ölçmə');
+  await expect(page.locator('#movzu-010')).toBeVisible();
+  await page.locator('#movzu-010 a').click();
+  await expect(page.locator('h1')).toHaveText(metadata.title);
+  await expect(page.locator('.simulation-callout')).toHaveCount(0);
+  await page.getByRole('button',{name:'Kelvin (K)',exact:true}).click();
+  await expect(page.locator('#quiz-feedback')).toContainText('Yanlış');
+  await page.getByRole('button',{name:'Nyuton (N)',exact:true}).click();
+  await expect(page.locator('#quiz-feedback')).toContainText('Doğru');
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await page.goto('/topic.html?id=movzu-029');
+  await page.locator('.simulation-callout a').click();
+  await expect(page.locator('#simulation-result')).toContainText('40.77 m');
+  await page.locator('#speed').fill('40');
+  await expect(page.locator('#simulation-result')).toContainText('163.10 m');
+  await page.getByRole('button',{name:'Başlanğıca qaytar'}).click();
+  await expect(page.locator('#simulation-result')).toContainText('40.77 m');
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await page.locator('.back-link').click(); await expect(page.locator('h1')).toContainText('İkiölçülü');
+  await page.goto('/branches.html'); await page.locator('#program-search').fill('zzzzzz');
+  await expect(page.locator('#search-count')).toContainText('0 uyğun');
+});
+test('missing lesson, network failure, retry and invalid metadata',async({page})=>{
+  await page.goto('/topic.html?id=missing'); await expect(page.locator('#lesson-status')).toContainText('tapılmadı');
+  await page.route('**/movzu-010.md',r=>r.fulfill({status:404,body:'missing'}));
+  await page.goto('/topic.html'); await expect(page.locator('#lesson-status')).toContainText('mümkün olmadı');
+  await page.unroute('**/movzu-010.md'); await page.getByRole('button',{name:'Yenidən cəhd et'}).click(); await expect(page.locator('h1')).toBeVisible();
+  await page.route('**/movzu-010.json',r=>r.fulfill({json:{...metadata,difficulty:'invalid'}}));
+  await page.reload(); await expect(page.locator('#lesson-status')).toContainText('mümkün olmadı');
+});
+test('new draft preview and publication use metadata without template edits',async({page})=>{
+  let status='draft';
+  const id='movzu-011';
+  await page.route('**/content/topics/index.json',r=>r.fulfill({json:{version:1,topics:[{id,path:`${id}.json`,status}]}}));
+  await page.route(`**/${id}.json`,r=>r.fulfill({json:{...metadata,id,status,lessonPage:`topic.html?id=${id}`,title:'Yeni dərs',content:`${id}.md`}}));
+  await page.route(`**/${id}.md`,r=>r.fulfill({body:'## Yeni məzmun\n\nSınaq dərsi. <img src=x onerror="window.injected=true">'}));
+  await page.goto(`/topic.html?id=${id}`); await expect(page.locator('#lesson-status')).toContainText('yayımlanmayıb');
+  await page.goto(`/topic.html?id=${id}&preview=1`); await expect(page.locator('h1')).toHaveText('Yeni dərs');
+  await expect(page.locator('#lesson-status')).toContainText('Qaralama'); expect(await page.evaluate(()=>window.injected)).toBeUndefined();
+  status='published'; await page.goto(`/topic.html?id=${id}`); await expect(page.locator('h1')).toHaveText('Yeni dərs');
+});

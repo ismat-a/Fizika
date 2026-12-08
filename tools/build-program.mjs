@@ -1,6 +1,8 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { STAGES } from '../assets/js/data.js';
 import { TOPICS } from '../assets/js/topics.js';
+import { loadCatalog } from './validate-content.mjs';
+const lessons = await loadCatalog();
 
 const escape = value => String(value).replace(/[&<>"']/g, character => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -13,8 +15,9 @@ const sections = STAGES.map(stage => {
     const topic = byId.get(id);
     if (!topic || topic.stage !== stage.id || seen.has(id)) throw new Error(`Invalid topic reference: ${id}`);
     seen.add(id);
-    const lesson = topic.lesson
-      ? `<p><a href="${escape(topic.lesson)}">Dərsi aç →</a></p>`
+    const metadata = lessons.get(id);
+    const lesson = metadata?.status === 'published'
+      ? `<p><a href="${escape(metadata.lessonPage)}">${escape(metadata.title)} — Dərsi aç →</a></p>`
       : '<p class="lesson-status">Proqram bəndi · ətraflı dərs əlavə edilməyib</p>';
     return `<li class="card program-topic" id="${escape(id)}"><h3 class="card-title">${index + 1}. ${escape(topic.title)}</h3><p class="math-requirement"><strong>Lazım olan riyaziyyat dərsləri:</strong> ${escape(topic.math)}</p>${lesson}</li>`;
   }).join('\n');

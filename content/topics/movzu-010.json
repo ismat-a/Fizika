@@ -1,16 +1,32 @@
 {
   "id": "movzu-010",
   "title": "Fizikada ölçmə və vahidlər",
-  "stage": "VII sinif",
+  "stage": "merhele-02",
   "difficulty": 1,
   "durationMinutes": 15,
-  "prerequisites": ["Onluq kəsrlər", "Ölçü vahidlərinin çevrilməsi"],
+  "prerequisites": [
+    "Onluq kəsrlər",
+    "Ölçü vahidlərinin çevrilməsi"
+  ],
   "objectives": [
     "Ölçü vahidinin fiziki kəmiyyət üçün əhəmiyyətini izah etmək",
     "Əsas SI vahidlərini tanımaq",
     "Sadə vahid çevirmələrini yerinə yetirmək"
   ],
-  "lessonPage": "../../topic.html",
+  "lessonPage": "topic.html?id=movzu-010",
   "simulation": null,
-  "status": "published"
+  "status": "published",
+  "content": "movzu-010.md",
+  "summary": "Ölçmə, SI vahidləri və vahidlərin çevrilməsi.",
+  "quiz": {
+    "question": "Hansı vahid SI sisteminin əsas vahidi deyil?",
+    "options": [
+      "Kelvin (K)",
+      "Kandela (cd)",
+      "Nyuton (N)",
+      "Amper (A)"
+    ],
+    "answer": 2,
+    "explanation": "Nyuton törəmə vahiddir: 1 N = 1 kg·m/s²."
+  }
 }

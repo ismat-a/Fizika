@@ -1,0 +1,32 @@
+{
+  "name": "fizika",
+  "version": "1.0.0",
+  "description": "Data-driven Azerbaijani physics lessons and simulations",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node tools/build-program.mjs",
+    "validate": "node tools/validate-content.mjs",
+    "check": "npm run validate && node tools/build-program.mjs --check && npm test",
+    "test:e2e": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ismat-a/Fizika.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ismat-a/Fizika/issues"
+  },
+  "homepage": "https://github.com/ismat-a/Fizika#readme",
+  "dependencies": {
+    "dompurify": "^3.5.1",
+    "marked": "^18.4.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  },
+  "private": true
+}

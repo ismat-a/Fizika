@@ -1,0 +1,33 @@
+{
+  "id": "movzu-029",
+  "title": "İkiölçülü hərəkət və maili atış",
+  "stage": "merhele-05",
+  "difficulty": 3,
+  "durationMinutes": 20,
+  "prerequisites": [
+    "Vektor proyeksiyaları",
+    "Sinus və kosinus"
+  ],
+  "objectives": [
+    "Sürəti üfüqi və şaquli komponentlərə ayırmaq",
+    "Uçuş müddətini, hündürlüyü və məsafəni hesablamaq"
+  ],
+  "lessonPage": "topic.html?id=movzu-029",
+  "simulation": {
+    "path": "simulations/projectile/index.html",
+    "title": "Maili atış simulyasiyası"
+  },
+  "status": "published",
+  "content": "movzu-029.md",
+  "summary": "Sabit ağırlıq təcili altında ikiölçülü hərəkətin modeli.",
+  "quiz": {
+    "question": "Eyni başlanğıc və son hündürlükdə hansı bucaq maksimum məsafə verir?",
+    "options": [
+      "30°",
+      "45°",
+      "60°"
+    ],
+    "answer": 1,
+    "explanation": "R = v₀² sin(2θ)/g; sin(90°) = 1 olduğuna görə θ = 45°."
+  }
+}
