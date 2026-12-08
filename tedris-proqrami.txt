@@ -1,0 +1,396 @@
+FİZİKANIN MƏRHƏLƏLİ TƏDRİS PROQRAMI
+Ümumi orta təhsildən ali təhsilin bakalavriat səviyyəsinədək
+Azərbaycan dilində inteqrasiya olunmuş tədris modeli — riyazi ilkin şərtlərlə genişləndirilmiş versiya
+
+İstifadə qaydası: hər mövzunun altında göstərilən riyaziyyat dərsləri mövzudan əvvəl və ya onunla paralel öyrənilir. Məktəb səviyyəsində yalnız yaşa uyğun elementar anlayışlar, universitetdə isə formal riyazi metodlar nəzərdə tutulur. Bu bölgü metodik tövsiyədir, rəsmi standart uyğunluğu auditi deyil.
+
+1. PROQRAMIN KONSEPSİYASI
+
+Məqsəd: fiziki hadisələri müşahidə etməkdən başlayaraq onların riyazi modelləşdirilməsinə, eksperimental yoxlanmasına və müstəqil elmi tədqiqinə qədər sistemli inkişafı təmin etmək.
+Əhatə: 10–22 yaş üçün hazırlıq, VII–XI siniflər və dördillik fizika bakalavriatı. Yaşlar təxminidir; şagirdin faktiki hazırlığı əsas götürülür.
+Metod: spiral tədris. Eyni anlayış əvvəl müşahidə, sonra sadə hesablamalar, daha sonra vektorlar, diferensial tənliklər və müasir nəzəriyyələr vasitəsilə yenidən öyrənilir.
+Bu sənəd rəsmi kurikulumun əvəzi deyil. Mövzu bölgüsü müəllif təklifidir; məktəbin qüvvədə olan proqramı və universitetin kredit planı ilə uyğunlaşdırılmalıdır.
+
+2. YAŞA UYĞUN TƏDRİS METODİKASI
+
+10–12 yaş: konkret müşahidələr, əyani modellər, ölçmə, oyunlaşdırılmış tapşırıqlar. 20–30 dəqiqəlik məşğələlər; formal nəzəriyyə tələb edilmir.
+12–14 yaş: səbəb-nəticə əlaqələri, sadə düsturlar, cədvəllər, qrafiklər, müqayisəli təcrübələr. 35–45 dəqiqəlik məşğələlər.
+14–17 yaş: abstrakt modellər, cəbr, triqonometriya, çoxmərhələli məsələlər, tədqiqat layihələri. 45–60 dəqiqəlik məşğələlər, fasilələrlə.
+17–22 yaş: riyazi isbat, hesablama fizikası, nəzəri modellər, elmi məqalələrin təhlili, laboratoriya hesabatları və tədqiqat. Məşğələ müddəti fənnin formasına uyğun müəyyən edilir.
+Bunlar sərt yaş hədləri deyil; fərdi inkişaf və öyrənmə ehtiyacları nəzərə alınmalıdır.
+
+3. HAZIRLIQ MƏRHƏLƏSİ — V–VI SİNİFLƏR (10–12 YAŞ)
+Məqsəd: təbiət hadisələrinə maraq və elmi düşüncə formalaşdırmaq.
+1. Maddə və cisim
+   Lazım olan riyaziyyat dərsləri:
+   • Natural ədədlər; çoxluqlar və təsnifat
+2. Uzunluq, kütlə, zaman, temperatur
+   Lazım olan riyaziyyat dərsləri:
+   • Onluq kəsrlər; ölçü vahidləri; ədəd oxu
+3. Hərəkət və qüvvə
+   Lazım olan riyaziyyat dərsləri:
+   • Toplama və çıxma; sadə nisbətlər; müqayisə
+4. İşıq və kölgə
+   Lazım olan riyaziyyat dərsləri:
+   • Düz xətt və şüa; uzunluqların müqayisəsi
+5. Səs
+   Lazım olan riyaziyyat dərsləri:
+   • Sayma; zaman intervalları; sadə diaqramlar
+6. İstilik
+   Lazım olan riyaziyyat dərsləri:
+   • Ədəd oxu; temperatur fərqi; cədvəllər
+7. Maqnitlər
+   Lazım olan riyaziyyat dərsləri:
+   • İstiqamətlər; simmetriya; müqayisə
+8. Yer və Günəş sistemi
+   Lazım olan riyaziyyat dərsləri:
+   • Çevrə və kürə; miqyas; böyük ədədlər
+9. Enerjinin gündəlik təzahürləri
+   Lazım olan riyaziyyat dərsləri:
+   • Sadə hesablamalar; kəmiyyətlərin müqayisəsi
+Riyaziyyat: natural və onluq ədədlər, kəsrlər, sadə nisbətlər, vahid çevirmələri, cədvəl və diaqramlar.
+Praktika: kölgə uzunluğunun müqayisəsi, təhlükəsiz materialların suda üzməsi, kağız konstruksiyaların dayanıqlığı, otaq temperaturunun müşahidəsi.
+Nəticə: müşahidəni fərziyyədən ayırır, ölçmə aparır və nəticəsini sadə dillə izah edir.
+Tövsiyə olunan əlavə yük: hər sinifdə həftədə 1 saat, 34 həftə.
+
+4. ÜMUMİ ORTA TƏHSİL
+
+VII SİNİF (12–13 YAŞ) — FİZİKAYA GİRİŞ
+1. Fiziki hadisələr, elmi metod, ölçmə və SI vahidləri.
+   Lazım olan riyaziyyat dərsləri:
+   • Onluq kəsrlər; ölçü vahidlərinin çevrilməsi; ədədi orta; yuvarlaqlaşdırma
+2. Maddənin zərrəcik modeli, diffuziya, aqreqat halları.
+   Lazım olan riyaziyyat dərsləri:
+   • Nisbət və mütənasiblik; sadə cədvəllər; həndəsi modellər
+3. Kütlə, həcm, sıxlıq.
+   Lazım olan riyaziyyat dərsləri:
+   • Həcm düsturları; bölmə; düz və tərs mütənasiblik
+4. Mexaniki hərəkət: yol, zaman, orta sürət.
+   Lazım olan riyaziyyat dərsləri:
+   • Nisbət; vahid çevirmələri; koordinat sistemi; yol-zaman qrafiki
+5. Qüvvə, ətalət, ağırlıq, elastiklik və sürtünmə.
+   Lazım olan riyaziyyat dərsləri:
+   • İşarəli ədədlər; istiqamətli parçalar; düz mütənasiblik
+6. Bərk cisimlərdə, mayelərdə və qazlarda təzyiq; Arximed qüvvəsi.
+   Lazım olan riyaziyyat dərsləri:
+   • Sahə və həcm; kəsrlər; sadə xətti tənliklər
+7. İş, güc və enerji haqqında ilkin anlayışlar.
+   Lazım olan riyaziyyat dərsləri:
+   • Vurma və bölmə; düsturun çevrilməsi; vahid çevirmələri
+Riyaziyyat: nisbət, sadə tənlik, koordinat sistemi, vahid çevirmələri.
+Praktika: xətkeşlə ölçmə, sıxlığın hesablanması, virtual qüvvə və hərəkət laboratoriyası.
+Nəticə: sadə fiziki məsələləri həll edir, ölçmələri cədvəldə göstərir.
+
+VIII SİNİF (13–14 YAŞ) — İSTİLİK VƏ ELEKTRİK
+1. Temperatur və daxili enerji.
+   Lazım olan riyaziyyat dərsləri:
+   • Ədəd oxu; temperatur fərqi; xətti qrafiklər
+2. İstilikvermə, xüsusi istilik tutumu, hal dəyişmələri.
+   Lazım olan riyaziyyat dərsləri:
+   • Xətti tənliklər; mütənasiblik; qrafiklərin hissələr üzrə təhlili
+3. Elektrik yükü və elektriklənmə.
+   Lazım olan riyaziyyat dərsləri:
+   • Müsbət və mənfi ədədlər; cəbr toplaması
+4. Cərəyan, gərginlik, müqavimət, Om qanunu.
+   Lazım olan riyaziyyat dərsləri:
+   • Xətti funksiyalar; qrafikin meyli; düsturun çevrilməsi
+5. Ardıcıl və paralel dövrələr, elektrik enerjisi və gücü.
+   Lazım olan riyaziyyat dərsləri:
+   • Adi kəsrlər; tərs kəmiyyətlər; sadə tənliklər sistemi; faiz
+6. Maqnit sahəsi, elektromaqnit hadisələrinə giriş.
+   Lazım olan riyaziyyat dərsləri:
+   • Müstəvi həndəsəsi; istiqamətlər; simmetriya
+Riyaziyyat: xətti funksiyalar, düsturun çevrilməsi, faiz, qrafikin meyli.
+Praktika: soyuma qrafikinin təhlili, virtual elektrik dövrələri və maqnit sahəsi simulyasiyaları.
+Nəticə: istilik və elektrik hadisələrini modelləşdirir, sadə dövrələri hesablayır.
+
+IX SİNİF (14–15 YAŞ) — MEXANİKA, DALĞALAR VƏ OPTİKA
+1. Yerdəyişmə, sürət və təcil; hərəkət qrafikləri.
+   Lazım olan riyaziyyat dərsləri:
+   • Koordinat sistemi; xətti və kvadrat funksiyalar; qrafik meyli və sahəsi
+2. Nyuton qanunları, qüvvələrin tarazlığı.
+   Lazım olan riyaziyyat dərsləri:
+   • Vektorların toplanması; Pifaqor teoremi; xətti tənliklər
+3. İmpuls və mexaniki enerjinin saxlanması.
+   Lazım olan riyaziyyat dərsləri:
+   • Kvadrat ifadələr; tənliklər sistemi; işarəli ədədlər
+4. Mexaniki rəqslər, dalğalar, səs və rezonans.
+   Lazım olan riyaziyyat dərsləri:
+   • Periodik funksiyalara giriş; tərs mütənasiblik; qrafiklər
+5. İşığın əks olunması, sınması, güzgülər, linzalar.
+   Lazım olan riyaziyyat dərsləri:
+   • Bucaqlar; oxşar üçbucaqlar; kəsrlər; ilkin triqonometriya
+6. Elektromaqnit dalğaları və atomun quruluşuna giriş.
+   Lazım olan riyaziyyat dərsləri:
+   • On ədədinin qüvvətləri; standart yazılış; nisbətlər
+Riyaziyyat: kvadrat tənlik, vektor anlayışı, Pifaqor teoremi, ilkin triqonometriya.
+Praktika: virtual rəqqas, hərəkət qrafikləri, optik şüa diaqramları.
+Nəticə: fiziki sistemi seçir, qanunu tətbiq edir, nəticənin vahidini və məntiqini yoxlayır.
+
+5. TAM ORTA TƏHSİL
+
+X SİNİF (15–16 YAŞ) — KLASSİK FİZİKANIN DƏRİNLƏŞDİRİLMƏSİ
+1. Vektorial kinematika, ikiölçülü hərəkətin riyazi modeli.
+   Lazım olan riyaziyyat dərsləri:
+   • Vektor proyeksiyaları; sinus və kosinus; kvadrat tənliklər
+2. Nyuton qanunlarının sistemli tətbiqi, sərbəst cisim diaqramları.
+   Lazım olan riyaziyyat dərsləri:
+   • Vektor cəbri; xətti tənliklər sistemi; triqonometriya
+3. İş və enerji, impuls, toqquşmaların nəzəri modelləri.
+   Lazım olan riyaziyyat dərsləri:
+   • Skalyar hasil; kvadrat funksiyalar; tənliklər sistemi
+4. Çevrə üzrə hərəkət, qravitasiya, Kepler qanunları.
+   Lazım olan riyaziyyat dərsləri:
+   • Radian; triqonometrik funksiyalar; tərs kvadrat asılılıq; ellipsə giriş
+5. Statika, qüvvə momenti, fırlanma hərəkətinə giriş.
+   Lazım olan riyaziyyat dərsləri:
+   • Qüvvə momenti üçün perpendikulyar məsafə; triqonometriya; tənliklər sistemi
+6. Hidrostatika, maye axınına giriş.
+   Lazım olan riyaziyyat dərsləri:
+   • Sahə və həcm; mütənasiblik; kvadrat kök
+7. Molekulyar-kinetik nəzəriyyə, ideal qaz və izoproseslər.
+   Lazım olan riyaziyyat dərsləri:
+   • Standart yazılış; mütənasiblik; hiperbola; qrafiklər
+8. Termodinamikanın birinci və ikinci qanunlarına giriş.
+   Lazım olan riyaziyyat dərsləri:
+   • İşarəli kəmiyyətlər; enerji balansı tənlikləri; qrafik altında sahə
+Riyaziyyat: vektor proyeksiyaları, triqonometrik funksiyalar, tənliklər sistemi, qrafik altında sahə.
+Praktika: hərəkətin videoanalizi, virtual qaz laboratoriyası, enerji balansı.
+Nəticə: çoxmərhələli məsələləri həll edir, ideal modelin tətbiq sərhədlərini izah edir.
+
+XI SİNİF (16–17 YAŞ) — ELEKTROMAQNETİZM VƏ MÜASİR FİZİKA
+1. Kulon qanunu, elektrik sahəsi, potensial, kondensatorlar.
+   Lazım olan riyaziyyat dərsləri:
+   • Vektor cəbri; tərs kvadrat funksiya; tənliklər; potensial qrafiki
+2. Sabit cərəyan, Kirxhof qaydaları, yarımkeçiricilər.
+   Lazım olan riyaziyyat dərsləri:
+   • Xətti tənliklər sistemi; kəsrlər; qeyri-xətti qrafiklər
+3. Maqnit sahəsi, Amper və Lorens qüvvələri.
+   Lazım olan riyaziyyat dərsləri:
+   • Vektor istiqamətləri; sinus; çevrə həndəsəsi
+4. Elektromaqnit induksiyası, Faradey qanunu, Lens qaydası.
+   Lazım olan riyaziyyat dərsləri:
+   • Sahə; kosinus; dəyişmə sürəti; törəməyə giriş
+5. Dəyişən cərəyan və elektromaqnit rəqslərinin nəzəri əsasları.
+   Lazım olan riyaziyyat dərsləri:
+   • Sinusoidal funksiyalar; faza; kvadrat orta anlayışı
+6. Dalğa optikası: interferensiya, difraksiya, polyarlaşma.
+   Lazım olan riyaziyyat dərsləri:
+   • Triqonometriya; faza fərqi; kiçik bucaq yaxınlaşması
+7. Fotoeffekt, foton, atom spektrləri, Bor modeli.
+   Lazım olan riyaziyyat dərsləri:
+   • Xətti funksiya; standart yazılış; tərs mütənasiblik
+8. Nüvə quruluşu, radioaktivlik və yarımparçalanmanın nəzəri təsviri.
+   Lazım olan riyaziyyat dərsləri:
+   • Eksponensial funksiya; loqarifm; ehtimalın ilkin anlayışları
+9. Xüsusi nisbilik nəzəriyyəsinə giriş.
+   Lazım olan riyaziyyat dərsləri:
+   • Kvadrat kök; nisbətlər; cəbri çevirmələr; koordinat qrafikləri
+Riyaziyyat: eksponensial və loqarifmik funksiyalar, törəmə və inteqralın ilkin mənası.
+Praktika: virtual induksiya, interferensiya, fotoeffekt və spektr simulyasiyaları.
+Nəticə: klassik və müasir fizikanın əsas modellərini müqayisə edir; ali təhsilə riyazi hazırlıq qazanır.
+
+6. MƏKTƏBDƏN UNİVERSİTETƏ KEÇİD (İXTİYARİ, 8 HƏFTƏ)
+1–2: cəbr, triqonometriya, vektorlar.
+3–4: limit, törəmə, inteqral və onların fiziki mənası.
+5: ölçmə qeyri-müəyyənliyi və məlumatların təhlili.
+6: Python ilə qrafik və sadə ədədi modelləşdirmə.
+7–8: mexanika və elektromaqnetizm üzrə inteqrativ məsələlər.
+Həftədə 3 saat, cəmi 24 saat; ehtiyac olduqda uzadılır.
+
+7. ALİ TƏHSİL — FİZİKA BAKALAVRİATI (4 İL, 8 SEMESTR)
+Bu hissə fizika ixtisası üzrə nümunəvi akademik ardıcıllıqdır; mühəndislik və müəllimlik ixtisasları üçün seçmə fənlər dəyişə bilər.
+
+I KURS — FUNDAMENTAL FİZİKA VƏ RİYAZİYYAT
+Semestr 1:
+- Ümumi fizika I: vektorial mexanika, iş-enerji, impuls, fırlanma, qravitasiya.
+  Lazım olan riyaziyyat dərsləri:
+  • Vektor cəbri; bir dəyişənli analiz; adi diferensial tənliklərə giriş
+- Riyazi analiz I: limitlər, törəmələr, inteqrallar.
+  Lazım olan riyaziyyat dərsləri:
+  • Elementar funksiyalar; cəbr; triqonometriya
+- Xətti cəbr I: matrislər, vektor fəzası, xətti tənliklər.
+  Lazım olan riyaziyyat dərsləri:
+  • Xətti tənliklər; koordinat həndəsəsi; çoxluqlar
+- Proqramlaşdırmaya giriş: Python, qrafiklər, ədədi hesablamalar.
+  Lazım olan riyaziyyat dərsləri:
+  • Məntiq; funksiyalar; ardıcıllıqlar; ədədi hesab
+- Fizika laboratoriyası I: ölçmə, qeyri-müəyyənlik, məlumatların işlənməsi.
+  Lazım olan riyaziyyat dərsləri:
+  • Təsviri statistika; xəta yayılması; xətti reqressiya
+Semestr 2:
+- Ümumi fizika II: elektrik və maqnetizm, sahə, potensial, dövrələr, induksiya.
+  Lazım olan riyaziyyat dərsləri:
+  • Vektor analizi; çoxqat inteqrallar; xətti tənliklər sistemi
+- Riyazi analiz II: çoxdəyişənli funksiyalar, çoxqat inteqrallar, vektor analizi.
+  Lazım olan riyaziyyat dərsləri:
+  • Riyazi analiz I; vektor cəbri
+- Diferensial tənliklər I: birinci və ikinci tərtib tənliklər.
+  Lazım olan riyaziyyat dərsləri:
+  • Törəmə və inteqral; kompleks ədədlərə giriş
+- Ümumi fizika III: rəqslər və dalğalar.
+  Lazım olan riyaziyyat dərsləri:
+  • Adi diferensial tənliklər; triqonometriya; kompleks ədədlər
+- Fizika laboratoriyası II: təhlükəsiz ölçmə və virtual modellər.
+  Lazım olan riyaziyyat dərsləri:
+  • Statistika; reqressiya; qeyri-müəyyənliyin yayılması
+Nəticə: törəmə və inteqralla fiziki qanunları tətbiq edir; təcrübə məlumatlarını təhlil edir.
+
+II KURS — NƏZƏRİ FİZİKAYA KEÇİD
+Semestr 3:
+- Analitik mexanika I: ümumiləşdirilmiş koordinatlar, Laqranj formalizmi, variasiya prinsipi.
+  Lazım olan riyaziyyat dərsləri:
+  • Çoxdəyişənli analiz; variasiya hesabı; adi diferensial tənliklər
+- Termodinamika: hal funksiyaları, entropiya, termodinamik potensiallar.
+  Lazım olan riyaziyyat dərsləri:
+  • Xüsusi törəmələr; tam diferensiallar; loqarifmlər; inteqral hesabı
+- Optika: həndəsi və dalğa optikası, koherentlik, Furye optikasına giriş.
+  Lazım olan riyaziyyat dərsləri:
+  • Kompleks ədədlər; triqonometriya; Furye analizinə giriş
+- Riyazi fizika metodları I: kompleks ədədlər, Furye sıraları, Laplas çevirməsi.
+  Lazım olan riyaziyyat dərsləri:
+  • Riyazi analiz I–II; xətti cəbr; kompleks ədədlər
+- Hesablama fizikası I: ədədi inteqrasiya və diferensial tənliklərin həlli.
+  Lazım olan riyaziyyat dərsləri:
+  • Ədədi analiz; interpolasiya; diferensial tənliklər; xəta analizi
+Semestr 4:
+- Analitik mexanika II: Hamilton formalizmi, kiçik rəqslər, mərkəzi qüvvə problemi.
+  Lazım olan riyaziyyat dərsləri:
+  • Variasiya hesabı; kanonik çevirmələr; xətti cəbr; məxsusi qiymətlər
+- Elektrodinamika I: elektrostatika, sərhəd məsələləri, Laplas və Puasson tənlikləri, maqnitostatika.
+  Lazım olan riyaziyyat dərsləri:
+  • Vektor analizi; Qrin, Qauss və Stoks teoremləri; sərhəd məsələləri
+- Müasir fizika: xüsusi nisbilik, kvant fərziyyələri, atom modelləri.
+  Lazım olan riyaziyyat dərsləri:
+  • Xətti cəbr; kompleks ədədlər; koordinat çevirmələri; eksponentlər
+- Riyazi fizika metodları II: xüsusi funksiyalar, qismən törəməli diferensial tənliklər.
+  Lazım olan riyaziyyat dərsləri:
+  • Adi diferensial tənliklər; Furye analizi; çoxdəyişənli analiz
+- Ehtimal nəzəriyyəsi və statistika: paylanmalar, reqressiya, qeyri-müəyyənlik.
+  Lazım olan riyaziyyat dərsləri:
+  • Kombinatorika; inteqral hesabı; xətti cəbr
+Nəticə: fundamental qanunları daha ümumi riyazi formalizmlə ifadə edir.
+
+III KURS — KVANT FİZİKASI VƏ SAHƏ NƏZƏRİYYƏLƏRİ
+Semestr 5:
+- Kvant mexanikası I: dalğa funksiyası, Şredinger tənliyi, operatorlar, ölçmə, potensial quyusu, harmonik ossilyator.
+  Lazım olan riyaziyyat dərsləri:
+  • Kompleks xətti cəbr; Hilbert fəzasına giriş; diferensial tənliklər; ehtimal
+- Elektrodinamika II: Maksvell tənlikləri, elektromaqnit dalğaları, sərhəd şərtləri, enerji axını.
+  Lazım olan riyaziyyat dərsləri:
+  • Vektor analizi; qismən törəməli diferensial tənliklər; Furye analizi
+- Statistik fizika I: mikro və makro hallar, Boltsman paylanması, statistik ansambllar.
+  Lazım olan riyaziyyat dərsləri:
+  • Ehtimal nəzəriyyəsi; kombinatorika; çoxdəyişənli analiz; loqarifmlər
+- Atom və molekul fizikası: spektrlər, kvant ədədləri, molekulyar rabitə.
+  Lazım olan riyaziyyat dərsləri:
+  • Operator cəbri; məxsusi qiymətlər; sferik koordinatlar; simmetriya
+- İxtisas laboratoriyası: spektroskopik məlumatların və simulyasiyaların təhlili.
+  Lazım olan riyaziyyat dərsləri:
+  • Statistik qiymətləndirmə; spektral analiz; reqressiya
+Semestr 6:
+- Kvant mexanikası II: bucaq momenti, spin, hidrogen atomu, yaxınlaşma metodları, eynicinsli zərrəciklər.
+  Lazım olan riyaziyyat dərsləri:
+  • Operatorlar; kommutatorlar; tenzor hasili; perturbasiya metodları; qrup nəzəriyyəsinə giriş
+- Statistik fizika II: Fermi–Dirak və Boze–Eynşteyn statistikası, faza keçidləri.
+  Lazım olan riyaziyyat dərsləri:
+  • Ehtimal paylanmaları; çoxqat inteqrallar; asimptotik analiz; xüsusi törəmələr
+- Bərk cisim fizikası I: kristal qəfəs, qarşılıqlı qəfəs, fononlar, enerji zonaları.
+  Lazım olan riyaziyyat dərsləri:
+  • Xətti cəbr; qəfəs həndəsəsi; Furye analizi; məxsusi qiymətlər
+- Hesablama fizikası II: Monte Karlo, ədədi xətti cəbr, modelin yoxlanılması.
+  Lazım olan riyaziyyat dərsləri:
+  • Monte Karlo metodları; ədədi xətti cəbr; ehtimal; optimallaşdırma
+- Elmi metodologiya: məqalə oxuma, akademik dürüstlük, məlumatların təkrarlana bilməsi.
+  Lazım olan riyaziyyat dərsləri:
+  • Statistik hipotez yoxlaması; məlumatların vizuallaşdırılması; xəta analizi
+Nəticə: kvant və statistik modelləri tətbiq edir, nəzəri və ədədi nəticələri müqayisə edir.
+
+IV KURS — İXTİSASLAŞMA VƏ TƏDQİQAT
+Semestr 7:
+- Nüvə və elementar zərrəciklər fizikası: nüvə modelləri, fundamental qarşılıqlı təsirlər, Standart Modelə konseptual giriş.
+  Lazım olan riyaziyyat dərsləri:
+  • Kompleks xətti cəbr; ehtimal paylanmaları; simmetriyalar; nisbilik kinematikasının riyaziyyatı
+- Bərk cisim fizikası II: yarımkeçiricilər, maqnetizm, ifratkeçiricilik.
+  Lazım olan riyaziyyat dərsləri:
+  • Furye analizi; statistik mexanikanın riyazi metodları; diferensial tənliklər
+- İrəli riyazi fizika: tenzorlar, simmetriyalar və qruplara giriş.
+  Lazım olan riyaziyyat dərsləri:
+  • Xətti cəbr; çoxdəyişənli analiz; abstrakt cəbrə giriş
+- Seçmə fənn I.
+  Lazım olan riyaziyyat dərsləri:
+  • Seçilən istiqamətə uyğun riyazi hazırlıq (aşağıdakı siyahıya bax)
+- Buraxılış tədqiqatı I: ədəbiyyat icmalı, tədqiqat sualı, metod və plan.
+  Lazım olan riyaziyyat dərsləri:
+  • Tədqiqata uyğun statistika; modelləşdirmə; ədədi metodlar
+Semestr 8:
+- Seçmə fənn II və III.
+  Lazım olan riyaziyyat dərsləri:
+  • Seçilən istiqamətə uyğun riyazi hazırlıq (aşağıdakı siyahıya bax)
+- Müasir fizika seminarı: elmi nəticələrin tənqidi təhlili.
+  Lazım olan riyaziyyat dərsləri:
+  • Qrafiklərin təhlili; statistika; məqaləyə uyğun riyazi metodlar
+- Buraxılış tədqiqatı II: məlumat və ya model təhlili, hesabat, təqdimat və müdafiə.
+  Lazım olan riyaziyyat dərsləri:
+  • Qeyri-müəyyənlik; statistik inferensiya; modelin yoxlanılması
+Seçmə istiqamətlər:
+- Astrofizika və kosmologiya
+  Lazım olan riyaziyyat dərsləri:
+  • Diferensial tənliklər; sferik həndəsə; statistika
+- Ümumi nisbiliyə giriş
+  Lazım olan riyaziyyat dərsləri:
+  • Tenzor analizi; diferensial həndəsə
+- Kvant informasiya
+  Lazım olan riyaziyyat dərsləri:
+  • Kompleks xətti cəbr; tenzor hasili; ehtimal; informasiya nəzəriyyəsi
+- Fotonika
+  Lazım olan riyaziyyat dərsləri:
+  • Kompleks analiz; Furye analizi; dalğa tənlikləri
+- Materialşünaslıq
+  Lazım olan riyaziyyat dərsləri:
+  • Kristal həndəsəsi; xətti cəbr; statistika
+- Biofizika
+  Lazım olan riyaziyyat dərsləri:
+  • Diferensial tənliklər; ehtimal; statistika
+- Hesablama fizikası
+  Lazım olan riyaziyyat dərsləri:
+  • Ədədi analiz; optimallaşdırma; ədədi xətti cəbr
+- Fizikanın tədrisi metodikası
+  Lazım olan riyaziyyat dərsləri:
+  • Təsviri statistika; qiymətləndirmə məlumatlarının təhlili
+Nəticə: müstəqil elmi problem formalaşdırır, uyğun nəzəri və hesablama metodunu seçir, nəticəsini əsaslandırır.
+
+8. RİYAZİ HAZIRLIĞIN ARDICILLIĞI
+V–VI: hesab və ölçü; VII: nisbət və tənlik; VIII: xətti funksiya; IX: vektor və triqonometriya; X: çoxmərhələli cəbr və qrafiklər; XI: eksponent, loqarifm, analizə giriş.
+I kurs: analiz, xətti cəbr, diferensial tənliklər; II kurs: kompleks analizə giriş, Furye və Laplas metodları, vektor analizi; III kurs: operatorlar, ehtimal və ədədi metodlar; IV kurs: tenzorlar, simmetriyalar, ixtisas üzrə riyazi metodlar.
+
+9. TƏDRİSİN TƏŞKİLİ VƏ QİYMƏTLƏNDİRMƏ
+Məktəb üçün nümunəvi əlavə/müstəqil tədris yükü: VII–IX sinifdə həftədə 2 saat, X–XI sinifdə 3 saat, 34 həftə. Cəmi 408 saat. Hazırlıq mərhələsi (68 saat) və keçid (24 saat) daxil edilərsə 500 saat. Bu rəqəmlər dövlət dərs yükü deyil.
+Universitet: hər semestr üçün nümunəvi 30 ECTS, cəmi 240 ECTS; kreditlərə bütün fənlər və müstəqil iş daxildir, yalnız fizika auditoriya saatları deyil. Konkret bölgü universitet tərəfindən müəyyən edilir.
+Dərsin ardıcıllığı: ilkin sual → müşahidə → konseptual izah → riyazi model → simulyasiya və ya təhlükəsiz təcrübə → məsələ → refleksiya.
+VII–IX qiymətləndirmə: anlayış 30%, məsələ 30%, praktik fəaliyyət 25%, layihə 15%.
+X–XI: anlayış 25%, məsələ 40%, praktik fəaliyyət 20%, layihə 15%.
+Universitet: nəzəri təhlil 25%, problem həlli 30%, laboratoriya və hesablama 25%, layihə və seminar 20%. Bunlar tövsiyəvi çəkilərdir.
+Hər modul əvvəlində diaqnostik yoxlama, sonunda konseptual suallar və yeni situasiyaya tətbiq. 75–80% mənimsəmə tövsiyəvi keçid göstəricisidir; zəif mövzular fərdi təkrar edilir.
+Təhlükəsizlik: məktəbdə təcrübələr yaşa uyğun, müəllim nəzarətli və təhlükəsiz olmalıdır. Şəbəkə elektrik gərginliyi, radioaktiv mənbələr və digər riskli avadanlıqlarla müstəqil fəaliyyət nəzərdə tutulmur. Universitetdə laboratoriyalar yalnız müvafiq təhlükəsizlik təlimi və nəzarətlə təşkil edilir.
+
+10. SPİRAL İNKİŞAF NÜMUNƏLƏRİ
+Hərəkət: müşahidə → orta sürət → təcil → Nyuton qanunları → diferensial tənlik → Laqranj və Hamilton formalizmi.
+Enerji: gündəlik nümunə → iş və güc → saxlanma → termodinamika → statistik mexanika → kvant enerji spektrləri.
+Elektrik: elektriklənmə → Om qanunu → sahə və potensial → Maksvell tənlikləri → materialların elektromaqnit xassələri.
+İşıq: kölgə → şüa modeli → sınma → dalğa modeli → foton → kvant optikasına giriş.
+
+11. ƏSAS RESURSLAR
+Azərbaycan Təhsil İnstitutu — 2025-ci il VII–XI fizika kurikulumu və qüvvədə olan proqramlar:
+https://arti.edu.az/fəaliyyətimiz/məzmun-və-qiymətləndirmə/umumi-təhsil/
+Elektron dərsliklər: https://www.e-derslik.edu.az/
+Khan Academy (məktəb səviyyəsi): https://www.khanacademy.org/science/highschool-physics
+PhET Azərbaycan (virtual laboratoriya): https://phet.colorado.edu/az/
+OpenStax Physics (məktəb): https://openstax.org/books/physics/pages/preface
+OpenStax University Physics (ali təhsilə giriş):
+https://openstax.org/books/university-physics-volume-1/pages/preface
+https://openstax.org/books/university-physics-volume-2/pages/preface
+https://openstax.org/books/university-physics-volume-3/pages/preface
+MIT fizika bakalavriatı: https://physics.mit.edu/academic-programs/undergrads/major/
+MIT açıq kursları: https://ocw.mit.edu/
+Qeyd: beynəlxalq mənbələrin əksəriyyəti ingilis dilindədir. Bu proqram onların mövzu və metodoloji yanaşmalarından ilhamlanan Azərbaycan dilində müstəqil sintezdir, rəsmi tərcümə deyil. Azərbaycan üzrə mənbə və MIT/OpenStax proqram təsvirləri 8 dekabr 2026 tarixində yoxlanılmışdır. Digər resurslar əlavə istifadə üçün göstərilmişdir.

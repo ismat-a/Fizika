@@ -1,0 +1,170 @@
+/* Fizika Yolu — bütün səhifələr üçün vahid, animasiyasız dizayn */
+:root {
+  color-scheme: light;
+  --bg: #f3f3ef;
+  --surface: #fcfcf9;
+  --surface-muted: #eaece7;
+  --border: #d5d9d2;
+  --text: #27332e;
+  --text-muted: #47554e;
+  --text-dim: #58655e;
+  --accent: #365e53;
+  --accent-hover: #294a41;
+  --radius: 8px;
+  --max-width: 1120px;
+}
+*, *::before, *::after { box-sizing: border-box; animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+html { font-size: 16px; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; line-height: 1.65; min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; width: 100%; }
+h1,h2,h3,h4,p { margin: 0; }
+h1,h2,h3,h4 { line-height: 1.35; font-weight: 650; overflow-wrap: anywhere; }
+h1 { font-size: clamp(1.85rem, 3.5vw, 2.65rem); letter-spacing: -.035em; }
+h2 { font-size: 1.45rem; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: .2em; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+button,input,select,textarea { font: inherit; }
+button { cursor: pointer; }
+code,pre { font-family: ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
+img,svg { max-width: 100%; }
+.container { max-width: var(--max-width); margin: 0 auto; padding: 0 28px 48px; }
+/* Başlıq və naviqasiya */
+.navbar { background: var(--surface); border-bottom: 1px solid var(--border); }
+.navbar-inner { max-width: var(--max-width); margin: auto; padding: 16px 28px; display: flex; align-items: center; gap: 18px 24px; flex-wrap: wrap; }
+.navbar-logo { color: var(--text); font-weight: 750; font-size: 1.2rem; letter-spacing: -.025em; white-space: nowrap; }
+.navbar-links { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.navbar-links a { padding: 7px 10px; border-radius: 5px; font-size: .9rem; color: var(--text-muted); font-weight: 550; }
+.navbar-links a.active { background: var(--surface-muted); color: var(--text); font-weight: 700; }
+.navbar-links a:hover { background: var(--surface-muted); text-decoration: none; }
+.navbar-actions { margin-left: auto; }
+.search-box { border: 1px solid var(--border); border-radius: 6px; background: var(--bg); }
+.search-box input { display: block; width: 218px; max-width: 100%; padding: 8px 11px; background: transparent; border: 0; color: var(--text); font-size: .85rem; border-radius: 6px; }
+.search-box input::placeholder { color: var(--text-dim); opacity: 1; }
+.btn { display: inline-flex; justify-content: center; align-items: center; padding: 10px 17px; min-height: 44px; border: 1px solid transparent; border-radius: 6px; font-size: .92rem; font-weight: 650; text-align: center; }
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-hover); text-decoration: none; }
+.btn-secondary { background: var(--surface); border-color: var(--border); color: var(--text); }
+.btn-secondary:hover { background: var(--surface-muted); text-decoration: none; }
+/* Ana səhifə */
+.hero { padding: 42px 36px; margin: 32px 0 40px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); text-align: left; }
+.hero h1 { max-width: 760px; }
+.hero p { color: var(--text-muted); max-width: 720px; margin: 14px 0 22px; font-size: 1.05rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.section { margin: 40px 0 0; }
+.section-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 20px; margin-bottom: 18px; }
+.section-header > p, .section-header > div > p { color: var(--text-muted); max-width: 760px; margin-top: 5px; }
+.section-label { color: var(--text-dim); font-size: .75rem; font-weight: 700; letter-spacing: .045em; text-transform: uppercase; margin-bottom: 4px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr)); gap: 16px; }
+.card { display: flex; flex-direction: column; min-width: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+.card-icon { font-size: 1.35rem; filter: grayscale(1); width: 38px; height: 38px; display: grid; place-items: center; background: var(--surface-muted); border-radius: 6px; margin-bottom: 12px; }
+.card-title { font-size: 1.08rem; margin-bottom: 8px; }
+.card-desc { color: var(--text-muted); font-size: .95rem; margin-bottom: 14px; flex-grow: 1; overflow-wrap: anywhere; }
+.card-desc:last-child { margin-bottom: 0; }
+.card-meta, .timeline-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 15px; font-size: .83rem; color: var(--text-dim); }
+.card-meta { margin-bottom: 14px; }
+.card-footer { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--border); font-size: .9rem; font-weight: 650; }
+.card-disabled { background: #f7f7f3; }
+.badge { display: inline-block; align-self: flex-start; padding: 3px 8px; background: var(--surface-muted); border-radius: 4px; color: var(--text-muted); font-size: .75rem; font-weight: 650; line-height: 1.5; }
+.card-highlight { border-color: #8ca399; }
+.card-highlight > .badge, aside .card > .badge { margin-bottom: 10px; }
+.card-link { color: var(--text); }
+.card-link:hover { border-color: var(--accent); text-decoration: none; }
+.lesson-link { display: block; font-size: .85rem; font-weight: 650; color: var(--accent); margin-top: 8px; }
+/* Mexanika və tədris xəritəsi */
+.page-back { margin: 24px 0 12px; }
+.branch-intro { padding: 26px; }
+.branch-intro h1 { font-size: 2rem; margin-bottom: 10px; }
+.stage { margin: 0 0 30px; }
+.stage-header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px; padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border); }
+.stage-header h3 { font-size: 1.04rem; }
+.stage-count { font-size: .83rem; color: var(--text-dim); }
+.timeline-item { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; }
+.timeline-dot { flex: 0 0 36px; height: 36px; display: grid; place-items: center; border: 1px solid var(--border); background: var(--surface-muted); border-radius: 6px; color: var(--text-muted); font-size: .8rem; font-variant-numeric: tabular-nums; font-weight: 700; }
+.timeline-card { flex: 1; min-width: 0; padding: 13px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; }
+.timeline-title { font-weight: 650; margin-bottom: 4px; overflow-wrap: anywhere; }
+.map-page { padding-top: 32px; }
+.map-page > p { color: var(--text-muted); margin: 10px 0 26px; max-width: 760px; }
+.map-layout { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; gap: 24px; }
+.map-layout .grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr)); gap: 12px; }
+.map-layout .card { padding: 16px; }
+/* Dərs oxuma sahəsi */
+.topic-container { max-width: 830px; margin: auto; padding: 30px 28px 48px; }
+.back-link { display: inline-block; font-size: .9rem; color: var(--accent); font-weight: 550; }
+.breadcrumb { margin: 12px 0; }
+.lesson-header { margin: 0 0 24px; }
+.lesson-header h1 { margin: 10px 0; }
+.lesson-header > p:last-child { color: var(--text-muted); }
+.topic-content { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 30px; line-height: 1.8; overflow-wrap: anywhere; }
+.topic-content h2 { font-size: 1.3rem; margin: 30px 0 12px; padding-top: 16px; border-top: 1px solid var(--border); }
+.topic-content h2:first-child { margin-top: 0; padding-top: 0; border: 0; }
+.topic-content p { margin: 10px 0; }
+.formula-block { margin: 16px 0; padding: 14px; background: var(--surface-muted); border: 1px solid var(--border); border-radius: 6px; text-align: center; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.formula-note { text-align: left; border-left: 3px solid #8ca399; }
+.lesson-list { padding-left: 24px; margin: 10px 0; }
+.table-wrap { overflow-x: auto; margin: 14px 0; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+th,td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+th { background: var(--surface-muted); color: var(--text); font-weight: 650; }
+tr:last-child td { border-bottom: 0; }
+.topic-nav { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.topic-nav-card { flex: 1; min-width: 0; padding: 13px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; font-weight: 600; }
+.topic-nav-card:hover { border-color: var(--accent); }
+.quiz-btn { display: block; width: 100%; text-align: left; padding: 11px 14px; margin-bottom: 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); }
+.quiz-btn:hover { background: var(--surface-muted); }
+.quiz-btn.correct { border-color: #58775e; background: #e3ebe0; }
+.quiz-btn.wrong { border-color: #997060; background: #f0e6e1; }
+.quiz-btn.correct::after { content: " — doğru"; font-weight: 650; }
+.quiz-btn.wrong::after { content: " — yanlış"; font-weight: 650; }
+.quiz-feedback { display: none; padding: 14px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-muted); margin-top: 12px; }
+.quiz-feedback.show { display: block; }
+/* Alt hissə */
+.footer { margin-top: auto; border-top: 1px solid var(--border); background: var(--surface); padding: 24px 28px; font-size: .85rem; color: var(--text-dim); }
+.footer-inner { max-width: calc(var(--max-width) - 56px); margin: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.footer strong { color: var(--text); }
+.footer-links { display: flex; flex-wrap: wrap; gap: 10px 20px; }
+/* Mobil və planşet ekranları */
+@media (max-width: 920px) { .navbar-actions { margin-left: 0; } .map-layout { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+  .container,.topic-container { padding-left: 16px; padding-right: 16px; padding-bottom: 32px; }
+  .navbar-inner { padding: 12px 16px; gap: 10px; }
+  .navbar-logo { width: 100%; }
+  .navbar-links { gap: 2px; width: 100%; }
+  .navbar-links a { padding: 7px 8px; font-size: .85rem; }
+  .navbar-actions,.search-box input { width: 100%; }
+  .hero { margin: 20px 0 26px; padding: 22px 18px; }
+  .hero-actions .btn { width: 100%; }
+  .section { margin-top: 28px; }
+  .card,.branch-intro,.topic-content { padding: 16px; }
+  .topic-content { line-height: 1.7; }
+  .timeline-card { padding: 10px; }
+  .timeline-dot { flex-basis: 30px; height: 30px; }
+  .footer { padding: 18px 16px; }
+  th,td { padding: 8px; }
+}
+
+/* Ana səhifə: bölmələrin nömrələnmiş siyahısı */
+.branch-list { list-style: none; padding: 0; margin: 0; counter-reset: branch; display: grid; gap: 10px; }
+.branch-list > .card { counter-increment: branch; display: grid; grid-template-columns: 2.5rem minmax(0, 1fr) auto; column-gap: 14px; row-gap: 5px; align-items: start; padding: 16px 20px; }
+.branch-list > .card::before { content: counter(branch, decimal-leading-zero); grid-column: 1; grid-row: 1 / 4; color: var(--text-muted); font-weight: 650; font-variant-numeric: tabular-nums; padding-top: 2px; }
+.branch-list .card-icon { display: none; }
+.branch-list .card-title, .branch-list .card-desc, .branch-list .card-meta { grid-column: 2; margin: 0; }
+.branch-list .card-footer { grid-column: 3; grid-row: 1 / 4; align-self: center; margin: 0; padding: 0; border: 0; }
+@media (max-width: 600px) {
+  .branch-list > .card { grid-template-columns: 2rem minmax(0, 1fr); padding: 14px; column-gap: 10px; }
+  .branch-list .card-footer { grid-column: 2; grid-row: auto; margin-top: 5px; }
+}
+
+/* Mərhələli proqram */
+[hidden] { display: none !important; }
+.program-heading { margin-bottom: 16px; }
+.program-note { padding: 16px; border: 1px solid var(--border); background: var(--surface-muted); border-radius: var(--radius); }
+.program-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.math-requirement { color: var(--text-muted); margin-bottom: 8px; }
+.lesson-status { color: var(--text-dim); font-size: .83rem; }
+.stage-notes { margin-top: 14px; gap: 8px; }
+.program-search { display: block; width: 100%; margin: 8px 0 12px; padding: 12px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); }
+.stage-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+.stage-links a { padding: 6px 10px; border: 1px solid var(--border); border-radius: 5px; background: var(--surface); }
+.source-section { gap: 12px; overflow-wrap: anywhere; }
+.program-topic:target, .program-stage:target { outline: 2px solid var(--accent); outline-offset: 4px; }
